@@ -1,0 +1,7 @@
+REST API -JSON 
+get/user -list all users 
+get/user/1- get the user id by 1
+get/user/2 - get the user id by 2 
+post/user - create new user 
+patch/user/1- edit trhe user with id 1 
+delete/user/1- delete the user with id  1 

@@ -1,0 +1,9 @@
+{
+    "empid":101,
+    "name":"Rachit",
+    "isActive":true,
+    "language":["english","hindi","punjabi"],
+    "techStack":{"primary":"php"},
+    "isplaced":null
+
+}
